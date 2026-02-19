@@ -9,7 +9,7 @@
 | **UClass_Register** | `0x751F328`| String XREF (unverified)       |
 | **ProcessEvent**    | `0x2DD98F0`| Pattern match with Windows     |
 
-
+and BTW the offset it's Hex text offset's
 
 
 
